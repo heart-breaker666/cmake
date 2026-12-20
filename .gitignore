@@ -1,0 +1,22 @@
+# CMake 构建和安装产物
+build/
+build-*/
+install/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+install_manifest.txt
+Testing/
+*.o
+*.a
+*.so
+*.tar.gz
+
+# 本地开发环境
+.vscode/
+.agents/
+.codex/
+.aws/
